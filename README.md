@@ -16,19 +16,22 @@
 ![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117&textColor=0D1117)&nbsp;
 ![TypeScript](https://img.shields.io/badge/-TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&labelColor=0D1117&color=0D1117)&nbsp;
 ![Node.JS](https://img.shields.io/badge/-Node.JS-0D1117?style=for-the-badge&logo=node.js&labelColor=0D1117&textColor=0D1117)&nbsp;
-![PHP](https://img.shields.io/badge/-PHP-0D1117?style=for-the-badge&logo=php&labelColor=0D1117&color=0D1117)&nbsp;
+![FLUTTER](https://img.shields.io/badge/-FLUTTER-0D1117?style=for-the-badge&logo=flutter&labelColor=0D1117&color=0D1117)&nbsp;
 ![GIT](https://img.shields.io/badge/-GIT-F05032?style=for-the-badge&logo=git&labelColor=0D1117&color=0D1117)&nbsp;
 
 ### Studying in this moment:
 ![JAVA](https://img.shields.io/badge/-JAVA-6DB33F?style=for-the-badge&logo=java&labelColor=0D1117&color=0D1117)&nbsp;
 ![Spring](https://img.shields.io/badge/-SPRING-6DB33F?style=for-the-badge&logo=spring&labelColor=0D1117&color=0D1117)&nbsp;
 ![Kotlin](https://img.shields.io/badge/-KOTLIN-6DB33F?style=for-the-badge&logo=kotlin&labelColor=0D1117&color=0D1117)&nbsp;
+![Flutter](https://img.shields.io/badge/-FLUTTER-6DB33F?style=for-the-badge&logo=flutter&labelColor=0D1117&color=0D1117)&nbsp;
 ![Jetpack Compose](https://img.shields.io/badge/-COMPOSE-4285F4?style=for-the-badge&logo=jetpack%20compose&labelColor=0D1117&color=0D1117)&nbsp;
 
+<!--
 <div align="center">
 <br><p align="centre"><b>Visitors Count</b></p>  
 <p align="center"><img align="center" src="https://profile-counter.glitch.me/{fco-henrique}/count.svg" /></p> 
 <br></div>
+-->
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/>
 
