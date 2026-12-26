@@ -1,4 +1,4 @@
-name: Contribution arcade
+name: Arcade e estatísticas
 
 on:
   schedule:
@@ -16,13 +16,23 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Generate contribution animation
+      - name: Obter arquivos do repositório
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Gerar animação de contribuições
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: fco-henrique
           games: pacman
 
-      - name: Publish light and dark SVGs
+      - name: Gerar estatísticas em português
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/gerar_estatisticas.py
+
+      - name: Publicar SVGs nos temas claro e escuro
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
