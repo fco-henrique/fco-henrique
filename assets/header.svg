@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="230" viewBox="0 0 920 230" role="img" aria-labelledby="title">
+  <title id="title">Francisco Henrique — Software Engineering</title>
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#18202b" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="230" rx="12" fill="#0d1117"/>
+  <rect x="1" y="1" width="918" height="228" rx="11" fill="url(#grid)" stroke="#29313d"/>
+  <path d="M650 36 H869 V70 H814 V110 H885 M679 195 H735 V151 H841 V195 H885" stroke="#303a4b" fill="none" stroke-width="2" stroke-linejoin="round"/>
+  <g fill="#f6ca46">
+    <rect x="670" y="32" width="8" height="8" rx="1"/>
+    <rect x="716" y="32" width="8" height="8" rx="1"/>
+    <rect x="762" y="32" width="8" height="8" rx="1"/>
+    <rect x="808" y="32" width="8" height="8" rx="1"/>
+    <rect x="846" y="106" width="8" height="8" rx="1"/>
+    <rect x="881" y="106" width="8" height="8" rx="1"/>
+    <rect x="675" y="191" width="8" height="8" rx="1"/>
+    <rect x="731" y="147" width="8" height="8" rx="1"/>
+    <rect x="784" y="147" width="8" height="8" rx="1"/>
+    <rect x="837" y="147" width="8" height="8" rx="1"/>
+    <rect x="881" y="191" width="8" height="8" rx="1"/>
+  </g>
+  <rect x="42" y="48" width="7" height="7" rx="1" fill="#f6ca46"/>
+  <text x="61" y="56" font-family="monospace" font-size="13" letter-spacing="2" fill="#f6ca46">FCO-HENRIQUE / GITHUB</text>
+  <text x="41" y="115" fill="#f0f6fc" font-size="45" font-weight="700" font-family="Arial, Helvetica, sans-serif" letter-spacing="-1.4">Francisco Henrique</text>
+  <text x="43" y="150" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#abb6c5">Software Engineering · UFC</text>
+  <path d="M43 184H130" stroke="#f6ca46" stroke-width="3" stroke-linecap="round"/>
+  <path d="M139 184H171" stroke="#303a4b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M180 184H190" stroke="#303a4b" stroke-width="3" stroke-linecap="round"/>
+</svg>
