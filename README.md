@@ -1,45 +1,45 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Francisco Henrique — Software Engineering"/>
+  <img src="./assets/header.svg" width="100%" alt="Francisco Henrique — Engenharia de Software"/>
 </div>
 
-## About me
+## Sobre mim
 
-I'm a Software Engineering student at the Federal University of Ceará (UFC), Brazil.
+Sou estudante de Engenharia de Software na Universidade Federal do Ceará (UFC).
 
-I enjoy building backend systems, exploring software architecture and turning real-world problems into useful digital products. I also have experience with mobile development.
+Gosto de desenvolver sistemas backend, explorar arquitetura de software e transformar problemas reais em soluções digitais úteis. Também tenho experiência com desenvolvimento mobile.
 
-## Tech stack
+## Tecnologias
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,java,kotlin,python,flutter,postgres,docker,git&perline=11" alt="TypeScript, JavaScript, Node.js, NestJS, Java, Kotlin, Python, Flutter, PostgreSQL, Docker and Git"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,java,kotlin,python,flutter,postgres,docker,git&perline=11" alt="TypeScript, JavaScript, Node.js, NestJS, Java, Kotlin, Python, Flutter, PostgreSQL, Docker e Git"/>
 </p>
 
-**Currently exploring:** backend architecture, API design and distributed systems.
+**Atualmente estudando:** arquitetura backend, desenvolvimento de APIs e sistemas distribuídos.
 
-## Contribution arcade
+## Arcade de contribuições
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fco-henrique/fco-henrique/output/pacman-contribution-graph-dark.svg">
-  <img alt="Animated Pac-Man journey through my GitHub contributions" src="https://raw.githubusercontent.com/fco-henrique/fco-henrique/output/pacman-contribution-graph.svg" width="100%">
+  <img alt="Pac-Man percorrendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/fco-henrique/fco-henrique/output/pacman-contribution-graph.svg" width="100%">
 </picture>
 
-<sub>Every contribution is a new dot on the map. <a href="https://github.com/abozanona/pacman-contribution-graph">Animation project</a>.</sub>
+<sub>Cada contribuição é um novo ponto no mapa. <a href="https://github.com/abozanona/pacman-contribution-graph">Projeto da animação</a>.</sub>
 
-## GitHub stats
+## Estatísticas do GitHub
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=fco-henrique&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=f6ca46&amp;icon_color=f6ca46&amp;text_color=c9d1d9">
-    <img width="48%" align="top" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=fco-henrique&amp;show_icons=true&amp;hide_border=true&amp;bg_color=ffffff&amp;title_color=866500&amp;icon_color=866500&amp;text_color=24292f">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fco-henrique/fco-henrique/output/estatisticas-dark.svg">
+    <img width="48%" align="top" alt="Estatísticas dos meus repositórios públicos" src="https://raw.githubusercontent.com/fco-henrique/fco-henrique/output/estatisticas.svg">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=fco-henrique&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=f6ca46&amp;text_color=c9d1d9">
-    <img width="48%" align="top" alt="Most used repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fco-henrique&amp;layout=compact&amp;hide_border=true&amp;bg_color=ffffff&amp;title_color=866500&amp;text_color=24292f">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fco-henrique/fco-henrique/output/linguagens-dark.svg">
+    <img width="48%" align="top" alt="Linguagens mais utilizadas nos meus repositórios públicos" src="https://raw.githubusercontent.com/fco-henrique/fco-henrique/output/linguagens.svg">
   </picture>
 </div>
 
 ---
 
 <div align="center">
-  <sub>One commit at a time. · <a href="https://github.com/fco-henrique?tab=repositories">Explore my repositories</a></sub>
+  <sub>Um commit de cada vez. · <a href="https://github.com/fco-henrique?tab=repositories">Explore meus repositórios</a></sub>
 </div>
